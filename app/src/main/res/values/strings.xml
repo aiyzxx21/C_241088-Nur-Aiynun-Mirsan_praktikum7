@@ -1,0 +1,27 @@
+
+<resources>
+    <string name="app_name">Praktikum 7</string>
+    <string name="judul_katalog">Katalog Film</string>
+    <string name="informasi_member">Informasi Member</string>
+    <string name="status_aplikasi">Status Aplikasi</string>
+    <string name="muat_ulang">Muat Ulang</string>
+    <string name="keluar">Keluar</string>
+    <string name="masuk_member">Masuk sebagai Member</string>
+    <string name="deskripsi_login">Masuk dengan akun member yang sudah didaftarkan.</string>
+    <string name="email_member">Email member</string>
+    <string name="password">Password</string>
+    <string name="masuk">Masuk</string>
+    <string name="belum_punya_akun">Belum punya akun? Daftar</string>
+    <string name="daftar_member">Daftar Member</string>
+    <string name="deskripsi_register">Member baru otomatis terhubung ke akun Anda lewat service token.</string>
+    <string name="nama_member">Nama member</string>
+    <string name="email">Email</string>
+    <string name="password_minimal">Password (minimal 8 karakter)</string>
+    <string name="ulangi_password">Ulangi password</string>
+    <string name="daftar">Daftar</string>
+    <string name="sudah_punya_akun">Sudah punya akun? Masuk</string>
+    <string name="poster_film">Poster film</string>
+    <string name="sinopsis">Sinopsis</string>
+    <string name="kembali">Kembali</string>
+
+</resources>

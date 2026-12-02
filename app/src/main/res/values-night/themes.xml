@@ -1,0 +1,5 @@
+<resources>
+    <style name="Base.Theme.Prak7"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    </style>
+</resources>
